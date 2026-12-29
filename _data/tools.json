@@ -2172,6 +2172,14 @@
     "featured": false
   },
   {
+    "category": "Developer Tools",
+    "description": "Convert a Wix blog RSS feed into WordPress WXR, Markdown ZIP or CSV in the browser and show the 20-post feed's limits.",
+    "featured": false,
+    "name": "Wix Blog Export Converter",
+    "pricing": "Free",
+    "url": "https://prometheus-maker.github.io/wix-blog-export/"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
